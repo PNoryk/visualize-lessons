@@ -1069,6 +1069,7 @@ body[data-controls-open="true"] .sd-subtitle-wrap {
       <div class="sd-telemetry" id="sd-telemetry" aria-live="polite"></div>
       <div class="sd-utils">
         <button type="button" class="sd-util-btn" id="sd-evidence-btn" aria-haspopup="dialog" aria-controls="sd-evidence">Evidence</button>
+        <a class="sd-util-btn" id="sd-lang-btn" href="index.html" title="Русская версия" hreflang="ru" style="text-decoration:none;color:inherit"><span>RU</span></a>
         <button type="button" class="sd-util-btn" id="sd-theme-btn" aria-label="Toggle color theme"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.4"/><path d="M8 1.6v1.4M8 13v1.4M1.6 8H3M13 8h1.4M3.5 3.5l1 1M11.5 11.5l1 1M12.5 3.5l-1 1M4.5 11.5l-1 1"/></svg><span>Dark</span></button>
         <button type="button" class="sd-util-btn" id="sd-sound-btn" aria-pressed="true" aria-label="Toggle narration sound"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 6.2h2.6l3.4-2.8v9.2L5.1 9.8H2.5z"/><path class="sd-sound-wave" d="M11 5.3a3.8 3.8 0 0 1 0 5.4M12.9 3.6a6.2 6.2 0 0 1 0 8.8"/></svg><span>Sound</span></button>
       </div>
@@ -7227,10 +7228,6 @@ const STUDIO_CONFIG = {"title":"How a chair slows down in the station","about":"
   });
 })(STUDIO_CONFIG, window.__studio);
 </script>
-<a id="lang-switch" href="index.html" title="Русская версия" lang="ru">RU</a>
-<style>#lang-switch{position:fixed;right:20px;bottom:20px;z-index:60;padding:8px 14px;border-radius:999px;font:600 13px/1 system-ui,sans-serif;letter-spacing:.04em;text-decoration:none;color:#1d1f23;background:rgba(255,255,255,.86);box-shadow:0 1px 3px rgba(0,0,0,.18)}
-#lang-switch:hover{background:#fff}
-html[data-theme="dark"] #lang-switch,body.dark #lang-switch,[data-theme="dark"] #lang-switch{color:#f1f0ea;background:rgba(30,32,37,.9)}</style>
-<script>document.getElementById("lang-switch").addEventListener("click",function(e){e.preventDefault();location.href=this.getAttribute("href")+location.hash;});</script>
+<script>document.getElementById("sd-lang-btn").addEventListener("click",function(e){e.preventDefault();location.href=this.getAttribute("href")+location.hash;});</script>
 </body>
 </html>
